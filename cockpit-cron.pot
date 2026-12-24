@@ -42,10 +42,60 @@ msgid "Delete"
 msgstr ""
 
 #: src/components/DeleteCronJobDialog.tsx:74
+#: src/components/PruneLogsDialog.tsx:70
 #: src/components/ToggleLoggingDialog.tsx:80
 #: src/components/AddCronJobDialog.tsx:146
-#: src/components/SkipUntilDialog.tsx:234 src/components/PruneLogsDialog.tsx:70
+#: src/components/SkipUntilDialog.tsx:234
 msgid "Cancel"
+msgstr ""
+
+#: src/components/CronJobsList.tsx:145
+msgid "No jobs match the filter"
+msgstr ""
+
+#: src/components/CronJobsList.tsx:146
+msgid "No system cron jobs"
+msgstr ""
+
+#: src/components/CronJobsList.tsx:146
+msgid "No user cron jobs"
+msgstr ""
+
+#: src/components/CronJobsList.tsx:150
+msgid "Loading cron jobs..."
+msgstr ""
+
+#: src/components/CronJobsList.tsx:155
+msgid "Failed to read the cron jobs"
+msgstr ""
+
+#: src/components/CronJobsList.tsx:164 src/manifest.json:0
+msgid "Cron jobs"
+msgstr ""
+
+#: src/components/PruneLogsDialog.tsx:52 src/components/PruneLogsDialog.tsx:62
+msgid "Failed to prune the cron job logs"
+msgstr ""
+
+#: src/components/PruneLogsDialog.tsx:60
+msgid "Prune logs of \"$0\"?"
+msgstr ""
+
+#: src/components/PruneLogsDialog.tsx:63
+msgid "The log file of the cron job \"$0\" will be permanently removed."
+msgstr ""
+
+#: src/components/PruneLogsDialog.tsx:67 src/components/CronJobRow.tsx:204
+msgid "Prune logs"
+msgstr ""
+
+#: src/components/CronJobsToolbar.tsx:46
+#: src/components/AddCronJobDialog.tsx:143
+msgid "Add job"
+msgstr ""
+
+#: src/components/CronJobsToolbar.tsx:51
+msgid "Filter jobs"
 msgstr ""
 
 #: src/components/ToggleLoggingDialog.tsx:55
@@ -77,6 +127,82 @@ msgstr ""
 
 #: src/components/ToggleLoggingDialog.tsx:77 src/components/CronJobRow.tsx:201
 msgid "Disable logging"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:117
+msgid "Enable job"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:132
+msgid "Skipped until $0"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:144 src/components/CronJobRow.tsx:186
+msgid "Job actions"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:151
+msgid "Run now"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:159
+msgid "Running job"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:169
+msgid "View logs"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:195
+msgid "Edit"
+msgstr ""
+
+#: src/components/CronJobRow.tsx:214
+msgid "Skip until..."
+msgstr ""
+
+#: src/components/CronJobRow.tsx:224
+msgid "Job logs"
+msgstr ""
+
+#: src/components/ImportCronJobsAlert.tsx:83
+msgid "$0 cron job is not managed by this plugin"
+msgid_plural "$0 cron jobs are not managed by this plugin"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/ImportCronJobsAlert.tsx:88
+msgid ""
+"Existing cron jobs outside of the managed section are left untouched. Import "
+"them to manage them from this page."
+msgstr ""
+
+#: src/components/ImportCronJobsAlert.tsx:91
+msgid "Import jobs"
+msgstr ""
+
+#: src/components/CronJobLogs.tsx:137
+msgid "Loading logs..."
+msgstr ""
+
+#: src/components/CronJobLogs.tsx:143
+msgid "Failed to read the job logs"
+msgstr ""
+
+#: src/components/CronJobLogs.tsx:151
+msgid "No runs recorded yet"
+msgstr ""
+
+#: src/components/CronJobLogs.tsx:174
+msgid "No runs on this day"
+msgstr ""
+
+#: src/components/CronJobLogs.tsx:195
+msgid "Manual"
+msgstr ""
+
+#: src/components/CronJobLogs.tsx:208
+msgid "No log selected"
 msgstr ""
 
 #: src/components/AddCronJobDialog.tsx:79
@@ -132,79 +258,6 @@ msgstr ""
 
 #: src/components/AddCronJobDialog.tsx:143
 msgid "Save"
-msgstr ""
-
-#: src/components/AddCronJobDialog.tsx:143
-#: src/components/CronJobsToolbar.tsx:46
-msgid "Add job"
-msgstr ""
-
-#: src/components/CronJobsList.tsx:145
-msgid "No jobs match the filter"
-msgstr ""
-
-#: src/components/CronJobsList.tsx:146
-msgid "No system cron jobs"
-msgstr ""
-
-#: src/components/CronJobsList.tsx:146
-msgid "No user cron jobs"
-msgstr ""
-
-#: src/components/CronJobsList.tsx:150
-msgid "Loading cron jobs..."
-msgstr ""
-
-#: src/components/CronJobsList.tsx:155
-msgid "Failed to read the cron jobs"
-msgstr ""
-
-#: src/components/CronJobsList.tsx:164 src/manifest.json:0
-msgid "Cron jobs"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:117
-msgid "Enable job"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:132
-msgid "Skipped until $0"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:144 src/components/CronJobRow.tsx:186
-msgid "Job actions"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:151
-msgid "Run now"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:159
-msgid "Running job"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:169
-msgid "View logs"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:195
-msgid "Edit"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:204 src/components/PruneLogsDialog.tsx:67
-msgid "Prune logs"
-msgstr ""
-
-#: src/components/CronJobRow.tsx:214
-msgid "Skip until..."
-msgstr ""
-
-#: src/components/CronJobRow.tsx:224
-msgid "Job logs"
-msgstr ""
-
-#: src/components/CronJobsToolbar.tsx:51
-msgid "Filter jobs"
 msgstr ""
 
 #: src/components/LevelSwitcher.tsx:32
@@ -264,58 +317,6 @@ msgstr ""
 
 #: src/components/SkipUntilDialog.tsx:230
 msgid "Resume now"
-msgstr ""
-
-#: src/components/CronJobLogs.tsx:137
-msgid "Loading logs..."
-msgstr ""
-
-#: src/components/CronJobLogs.tsx:143
-msgid "Failed to read the job logs"
-msgstr ""
-
-#: src/components/CronJobLogs.tsx:151
-msgid "No runs recorded yet"
-msgstr ""
-
-#: src/components/CronJobLogs.tsx:174
-msgid "No runs on this day"
-msgstr ""
-
-#: src/components/CronJobLogs.tsx:195
-msgid "Manual"
-msgstr ""
-
-#: src/components/CronJobLogs.tsx:208
-msgid "No log selected"
-msgstr ""
-
-#: src/components/ImportCronJobsAlert.tsx:83
-msgid "$0 cron job is not managed by this plugin"
-msgid_plural "$0 cron jobs are not managed by this plugin"
-msgstr[0] ""
-msgstr[1] ""
-
-#: src/components/ImportCronJobsAlert.tsx:88
-msgid ""
-"Existing cron jobs outside of the managed section are left untouched. Import "
-"them to manage them from this page."
-msgstr ""
-
-#: src/components/ImportCronJobsAlert.tsx:91
-msgid "Import jobs"
-msgstr ""
-
-#: src/components/PruneLogsDialog.tsx:52 src/components/PruneLogsDialog.tsx:62
-msgid "Failed to prune the cron job logs"
-msgstr ""
-
-#: src/components/PruneLogsDialog.tsx:60
-msgid "Prune logs of \"$0\"?"
-msgstr ""
-
-#: src/components/PruneLogsDialog.tsx:63
-msgid "The log file of the cron job \"$0\" will be permanently removed."
 msgstr ""
 
 #: src/manifest.json:0
